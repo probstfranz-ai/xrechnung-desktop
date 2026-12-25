@@ -17,7 +17,7 @@ auf dem eigenen Rechner verarbeitet.
 
 ## Herunterladen
 
-- Installer: [aktuelle Version unter Releases](https://github.com/probstfranz-ai/xrechnung-desktop/releases/latest)
+- Installer: [aktuelle Version unter Releases](https://github.com/fpr-info/xrechnung-desktop/releases/latest)
 - Beschreibung und Download auf der Website: [fpr-info.de/xrechnung-viewer-windows](https://fpr-info.de/xrechnung-viewer-windows/)
 
 Dieselben Werkzeuge laufen ohne Installation im Browser:
