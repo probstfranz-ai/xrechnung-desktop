@@ -1,0 +1,47 @@
+{
+  "name": "xrechnung-viewer-desktop",
+  "productName": "XRechnung Viewer",
+  "version": "1.0.0",
+  "description": "E-Rechnungen ansehen, erstellen, prüfen und in ZUGFeRD umwandeln - mit Oberfläche und Kommandozeile",
+  "author": "Franz Probst",
+  "homepage": "https://fpr-info.de/e-rechnung-werkzeuge/",
+  "license": "GPL-2.0-or-later",
+  "private": true,
+  "main": "main.js",
+  "scripts": {
+    "sync": "node scripts/sync.js",
+    "start": "electron .",
+    "cli": "electron . --cli",
+    "build:cli": "node scripts/build-cli.js",
+    "dist": "node scripts/sync.js && node scripts/build-cli.js && electron-builder --win nsis --x64"
+  },
+  "build": {
+    "appId": "de.fpr-info.xrechnung-viewer",
+    "productName": "XRechnung Viewer",
+    "copyright": "Franz Probst, fpr-info.de",
+    "directories": { "output": "dist", "buildResources": "build" },
+    "files": ["main.js", "preload.js", "app/**/*"],
+    "extraResources": [{ "from": "cli/bin", "to": "cli", "filter": ["xrechnung.exe"] }],
+    "electronLanguages": ["de", "en-US"],
+    "win": { "target": [{ "target": "nsis", "arch": ["x64"] }], "icon": "build/icon.png" },
+    "nsis": {
+      "oneClick": false,
+      "perMachine": false,
+      "allowElevation": true,
+      "allowToChangeInstallationDirectory": true,
+      "artifactName": "XRechnung-Viewer-Setup-${version}.${ext}",
+      "shortcutName": "XRechnung Viewer",
+      "uninstallDisplayName": "XRechnung Viewer ${version}",
+      "createDesktopShortcut": true,
+      "runAfterFinish": true,
+      "deleteAppDataOnUninstall": false,
+      "language": "1031",
+      "installerLanguages": ["de_DE"],
+      "include": "build/installer.nsh"
+    }
+  },
+  "devDependencies": {
+    "electron": "^45.0.0",
+    "electron-builder": "^26.0.0"
+  }
+}

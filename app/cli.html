@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self' blob: data:; script-src 'self'; style-src 'self' 'unsafe-inline'; object-src 'none'; base-uri 'none'">
+<title>XRechnung Viewer – Kommandozeile</title>
+</head>
+<body>
+<!-- Unsichtbare Seite für die Kommandozeile: dieselben Werkzeuge wie in der Oberfläche. -->
+<div id="v" class="fpr-xrv" data-site="fpr-info.de"></div>
+<div id="z" class="fpr-xrv fpr-xrz" data-fonts="web/vendor/fonts/" data-site="fpr-info.de"></div>
+<div id="p" class="fpr-xrv fpr-xrp" data-site="fpr-info.de"></div>
+<script src="web/vendor/jspdf.umd.min.js"></script>
+<script src="web/assets/girocode.js"></script>
+<script src="web/assets/viewer.js"></script>
+<script src="web/assets/zugferd.js"></script>
+<script src="web/assets/codelisten.js"></script>
+<script src="web/assets/pruefer.js"></script>
+<script src="cli-page.js"></script>
+</body>
+</html>

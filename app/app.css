@@ -1,0 +1,136 @@
+/* Rahmen des Desktop-Programms; die Werkzeuge selbst bringt web/assets/viewer.css mit. */
+:root {
+	--fpr-blue: #0369a1;
+	--fpr-petrol: #075985;
+}
+
+html, body {
+	margin: 0;
+	height: 100%;
+}
+
+body {
+	font-family: "Segoe UI", system-ui, sans-serif;
+	background: #f3f6fb;
+	color: #0b1220;
+	display: flex;
+	flex-direction: column;
+}
+
+.app-head {
+	flex: none;
+	display: flex;
+	align-items: center;
+	gap: 20px;
+	padding: 0 16px;
+	background: #fff;
+	border-bottom: 1px solid #cfd8e3;
+}
+
+.app-title {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	font-weight: 600;
+	font-size: 13px;
+	white-space: nowrap;
+}
+
+.app-tabs {
+	display: flex;
+	gap: 4px;
+	overflow-x: auto;
+}
+
+.app-tabs button {
+	font: inherit;
+	font-size: 13px;
+	padding: 7px 10px 5px;
+	border: 0;
+	border-bottom: 2px solid transparent;
+	background: none;
+	color: #5b6672;
+	cursor: pointer;
+	white-space: nowrap;
+}
+
+.app-tabs button:hover {
+	color: #0b1220;
+}
+
+.app-tabs button[aria-selected="true"] {
+	color: var(--fpr-petrol);
+	border-bottom-color: var(--fpr-blue);
+	font-weight: 600;
+}
+
+.app-tabs button:focus-visible {
+	outline: 2px solid var(--fpr-blue);
+	outline-offset: -2px;
+}
+
+.app-main {
+	flex: 1;
+	overflow-y: auto;
+	padding: 8px 16px 32px;
+}
+
+.app-main > section {
+	max-width: 980px;
+	margin: 0 auto;
+}
+
+.app-main .fpr-xrv {
+	margin: 8px 0 0;
+}
+
+.app-lead {
+	margin: 0;
+	color: #5b6672;
+	font-size: 12px;
+	line-height: 1.4;
+}
+
+@media (max-width: 760px) {
+	.app-title span {
+		display: none;
+	}
+	.app-head {
+		gap: 12px;
+		padding: 0 12px;
+	}
+}
+
+/* Ergebnisleiste der Werkzeuge im Programm flacher als auf der Website,
+   damit die Rechnung möglichst weit oben beginnt. */
+.app-main .fpr-xrv-bar {
+	padding: 5px 10px;
+	gap: 4px 12px;
+	border-radius: 8px;
+	font-size: 13px;
+}
+
+.app-main .fpr-xrv-bar .fpr-xrv-btn {
+	padding: 4px 12px;
+	font-size: 13px;
+	min-height: 0;
+	line-height: 1.4;
+}
+
+.app-main .fpr-xrv-result > .fpr-xrv-pages,
+.app-main .fpr-xrv-result > .fpr-xrp-report {
+	margin-top: 8px;
+}
+
+/* Sobald eine Datei geladen ist, entfällt die Beschreibungszeile. */
+.app-main > section:has(.fpr-xrv-loaded) .app-lead {
+	display: none;
+}
+
+.app-main > section:has(.fpr-xrv-loaded) .fpr-xrv {
+	margin-top: 0;
+}
+
+.app-main .fpr-xrv-pages {
+	padding-top: 12px;
+}

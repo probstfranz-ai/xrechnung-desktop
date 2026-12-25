@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self' blob: data:; script-src 'self'; style-src 'self' 'unsafe-inline'; connect-src 'self' blob: data:; object-src 'none'; base-uri 'none'">
+<title>XRechnung Viewer</title>
+<link rel="stylesheet" href="web/assets/viewer.css">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header class="app-head">
+	<div class="app-title"><img src="icon.png" alt="" width="18" height="18"><span>XRechnung Viewer</span></div>
+	<nav class="app-tabs" role="tablist" aria-label="Werkzeuge">
+		<button type="button" role="tab" data-tab="anzeigen" aria-controls="tab-anzeigen">Ansehen</button>
+		<button type="button" role="tab" data-tab="erstellen" aria-controls="tab-erstellen">Erstellen</button>
+		<button type="button" role="tab" data-tab="zugferd" aria-controls="tab-zugferd">In ZUGFeRD umwandeln</button>
+		<button type="button" role="tab" data-tab="pruefen" aria-controls="tab-pruefen">Prüfen</button>
+	</nav>
+</header>
+<main class="app-main">
+	<section id="tab-anzeigen" role="tabpanel" hidden>
+		<p class="app-lead">XRechnung (XML, UBL oder CII) oder ZUGFeRD-PDF als lesbare Rechnung ansehen und als PDF speichern.</p>
+		<div class="fpr-xrv" data-sample="web/assets/beispiel-xrechnung.xml" data-site="fpr-info.de"></div>
+	</section>
+	<section id="tab-erstellen" role="tabpanel" hidden>
+		<p class="app-lead">Formular ausfüllen und als XRechnung (UBL oder CII) oder als ZUGFeRD-PDF speichern.</p>
+		<div class="fpr-xrv fpr-xre" data-fonts="web/vendor/fonts/" data-site="fpr-info.de"></div>
+	</section>
+	<section id="tab-zugferd" role="tabpanel" hidden>
+		<p class="app-lead">XRechnung im CII-Format in eine ZUGFeRD-PDF umwandeln (PDF/A-3 mit eingebetteter XML). UBL wird nicht umgewandelt.</p>
+		<div class="fpr-xrv fpr-xrz" data-sample="web/assets/beispiel-xrechnung-cii.xml" data-fonts="web/vendor/fonts/" data-site="fpr-info.de"></div>
+	</section>
+	<section id="tab-pruefen" role="tabpanel" hidden>
+		<p class="app-lead">Vorprüfung gegen die wichtigsten Regeln der EN 16931 und der XRechnung, mit Prüfprotokoll. Kein Ersatz für den Validator der KoSIT.</p>
+		<div class="fpr-xrv fpr-xrp" data-sample="web/assets/beispiel-xrechnung.xml" data-sample-bad="web/assets/beispiel-fehlerhaft.xml" data-site="fpr-info.de"></div>
+	</section>
+</main>
+<script src="web/vendor/jspdf.umd.min.js"></script>
+<script src="web/assets/girocode.js"></script>
+<script src="web/assets/viewer.js"></script>
+<script src="web/assets/zugferd.js"></script>
+<script src="web/assets/ersteller.js"></script>
+<script src="web/assets/codelisten.js"></script>
+<script src="web/assets/pruefer.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
