@@ -422,7 +422,7 @@ function about() {
 }
 
 function buildMenu() {
-	const tabs = [['anzeigen', 'Ansehen'], ['erstellen', 'Erstellen'], ['zugferd', 'In ZUGFeRD umwandeln'], ['pruefen', 'Prüfen']];
+	const tabs = [['anzeigen', 'Ansehen'], ['pruefen', 'Prüfen'], ['erstellen', 'Erstellen'], ['zugferd', 'In ZUGFeRD umwandeln']];
 	Menu.setApplicationMenu(Menu.buildFromTemplate([
 		{
 			label: '&Datei',
@@ -448,7 +448,10 @@ function buildMenu() {
 			label: '&Ansicht',
 			submenu: tabs.map(function (t, i) {
 				return { label: t[1], accelerator: 'CmdOrCtrl+' + (i + 1), click: function () { showTab(t[0]); } };
-			}).concat([
+			}).reduce(function (list, item, i) {
+				// Trennlinie wie in der Reiterleiste: nach „Prüfen“
+				return list.concat(i === 2 ? [{ type: 'separator' }, item] : [item]);
+			}, []).concat([
 				{ type: 'separator' },
 				{ label: 'Vergrößern', role: 'zoomIn', accelerator: 'CmdOrCtrl+Plus' },
 				{ label: 'Verkleinern', role: 'zoomOut' },

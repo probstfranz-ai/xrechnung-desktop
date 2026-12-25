@@ -1,7 +1,7 @@
 {
   "name": "xrechnung-viewer-desktop",
   "productName": "XRechnung Viewer",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "E-Rechnungen ansehen, erstellen, prüfen und in ZUGFeRD umwandeln - mit Oberfläche und Kommandozeile",
   "author": "Franz Probst",
   "homepage": "https://fpr-info.de/e-rechnung-werkzeuge/",

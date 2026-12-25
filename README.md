@@ -20,9 +20,9 @@ Ergebnis: `dist\XRechnung-Viewer-Setup-<Version>.exe`. Für eine neue Version di
 
 | Aufruf | Wirkung |
 | --- | --- |
-| `XRechnung-Viewer-Setup-1.0.2.exe` | mit Assistent |
-| `XRechnung-Viewer-Setup-1.0.2.exe /S /currentuser` | still, nur für den angemeldeten Benutzer, ohne Adminrechte |
-| `XRechnung-Viewer-Setup-1.0.2.exe /S /allusers` | still, für alle Benutzer (braucht Adminrechte) |
+| `XRechnung-Viewer-Setup-1.0.3.exe` | mit Assistent |
+| `XRechnung-Viewer-Setup-1.0.3.exe /S /currentuser` | still, nur für den angemeldeten Benutzer, ohne Adminrechte |
+| `XRechnung-Viewer-Setup-1.0.3.exe /S /allusers` | still, für alle Benutzer (braucht Adminrechte) |
 | `... /S /allusers /D=C:\Programme\XRechnung Viewer` | anderer Zielordner (`/D=` als letztes, ohne Anführungszeichen) |
 | `"<Zielordner>\Uninstall XRechnung Viewer.exe" /S /currentuser` | still deinstallieren (bzw. `/allusers`) |
 

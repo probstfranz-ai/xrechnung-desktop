@@ -37,6 +37,8 @@ body {
 }
 
 .app-tabs {
+	flex: 1 1 auto;
+	min-width: 0;
 	display: flex;
 	gap: 4px;
 	overflow-x: auto;
@@ -52,6 +54,13 @@ body {
 	color: #5b6672;
 	cursor: pointer;
 	white-space: nowrap;
+}
+
+/* „Ansehen / Prüfen“ (vorhandene Rechnung) stehen links, „Erstellen / Umwandeln“
+   rechtsbündig am Rand: Der Abstandhalter schiebt sie dorthin. */
+.app-tabs-sep {
+	flex: 1 1 24px;
+	min-width: 24px;
 }
 
 .app-tabs button:hover {
