@@ -2102,7 +2102,7 @@
 	}
 
 	function initAll() {
-		Array.prototype.forEach.call(document.querySelectorAll('.fpr-xrv:not(.fpr-xre):not(.fpr-xrz):not(.fpr-xrp):not(.fpr-gc):not(.fpr-br):not(.fpr-of):not(.fpr-qr):not(.fpr-sk):not(.fpr-cm)'), initViewer);
+		Array.prototype.forEach.call(document.querySelectorAll('.fpr-xrv:not(.fpr-xre):not(.fpr-xrz):not(.fpr-xrp):not(.fpr-gc):not(.fpr-br):not(.fpr-of):not(.fpr-qr):not(.fpr-sk):not(.fpr-cm):not(.fpr-pw)'), initViewer);
 	}
 
 	// Vom E-Rechnung-Ersteller (ersteller.js) mitbenutzte Funktionen.

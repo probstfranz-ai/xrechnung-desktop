@@ -134,3 +134,8 @@ body {
 .app-main .fpr-xrv-pages {
 	padding-top: 12px;
 }
+
+/* Der Hinweis „nur im Browser verarbeitet“ der Web-Werkzeuge entfällt im Programm. */
+.app-main .fpr-xrv-privacy {
+	display: none;
+}
